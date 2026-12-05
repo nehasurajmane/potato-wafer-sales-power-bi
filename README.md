@@ -34,6 +34,7 @@ The project uses an Excel sales dataset containing information such as Date, Sta
 ## Project Files
 - `Potato Wafer Sales Dashboard.pbix` – Power BI dashboard
 - `Potato_Wafer_Sales_PowerBI_Project(1).xlsx` – Excel dataset
+- `Output.jpg` - Project execution Output
 
 ## Conclusion
 This project demonstrates how Power BI can be used to transform sales data into meaningful visual insights to support business analysis and decision-making.
